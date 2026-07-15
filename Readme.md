@@ -8,3 +8,5 @@ example command to run program:
 "uv run main.py WeatherData.csv TurbineSpecs.csv combined.csv"
 
 There is a MakeFile for this program. Use "make clean" to remove generated .csv files from previous program executions.
+
+NOTE: to clone this repository please use 'git clone https://github.com/valgrind-abuser/Wind_Turbine_Simulator' in your terminal.
