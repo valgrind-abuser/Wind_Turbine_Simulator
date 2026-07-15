@@ -7,3 +7,4 @@ Made for Personal Project assignment in Boot.dev
 example command to run program: 
 "uv run main.py WeatherData.csv TurbineSpecs.csv combined.csv"
 
+There is a MakeFile for this program. Use "make clean" to remove generated .csv files from previous program executions.
